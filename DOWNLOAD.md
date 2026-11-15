@@ -13,3 +13,4 @@
 
 - This repository is a task-specific packaging for benchmarking and analytics.
 - The authoritative original distribution remains on Science Data Bank.
+- The dataset contains 51,012 images for distress identification: 50,000 from Shanghai, China and 1,012 from California, USA.

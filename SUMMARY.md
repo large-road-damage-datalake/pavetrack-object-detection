@@ -3,8 +3,8 @@
 - Dataset package: PaveTrack
 - Source dataset: Science Data Bank (PaveTrack)
 - Task: object_detection
-- Image count: 46124
-- Annotation count: 176243
+- Image count: 51012
+- Annotation count: 202566
 - Class setup: 11 (alligator crack, clay-patched crack, crack, manhole, patched alligator crack, patched crack, patched pothole, pothole, puddle, speed bump, street waste)
 
 Primary references:

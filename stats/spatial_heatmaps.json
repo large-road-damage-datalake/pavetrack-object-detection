@@ -19,6 +19,10 @@
       "file": "visualizations/spatial_heatmaps/pothole.png"
     },
     {
+      "class": "street waste",
+      "file": "visualizations/spatial_heatmaps/street_waste.png"
+    },
+    {
       "class": "patched pothole",
       "file": "visualizations/spatial_heatmaps/patched_pothole.png"
     },
@@ -27,8 +31,12 @@
       "file": "visualizations/spatial_heatmaps/alligator_crack.png"
     },
     {
-      "class": "street waste",
-      "file": "visualizations/spatial_heatmaps/street_waste.png"
+      "class": "speed bump",
+      "file": "visualizations/spatial_heatmaps/speed_bump.png"
+    },
+    {
+      "class": "puddle",
+      "file": "visualizations/spatial_heatmaps/puddle.png"
     },
     {
       "class": "patched alligator crack",
@@ -37,14 +45,6 @@
     {
       "class": "clay-patched crack",
       "file": "visualizations/spatial_heatmaps/clay-patched_crack.png"
-    },
-    {
-      "class": "speed bump",
-      "file": "visualizations/spatial_heatmaps/speed_bump.png"
-    },
-    {
-      "class": "puddle",
-      "file": "visualizations/spatial_heatmaps/puddle.png"
     }
   ]
 }

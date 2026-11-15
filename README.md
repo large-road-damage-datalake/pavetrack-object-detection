@@ -5,8 +5,8 @@
 PaveTrack is a task-specific package derived from the Science Data Bank release of PaveTrack.
 
 - Task: object_detection
-- Images: 46124
-- Annotations: 176243
+- Images: 51012
+- Annotations: 202566
 - Classes: 11 (alligator crack, clay-patched crack, crack, manhole, patched alligator crack, patched crack, patched pothole, pothole, puddle, speed bump, street waste)
 - Annotation format: YOLO TXT bounding boxes
 

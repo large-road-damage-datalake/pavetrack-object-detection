@@ -22,7 +22,7 @@
     "label_taxonomy_version": "road_damage_v2"
   },
   "imaging_setup": {
-    "camera": "Vehicle-mounted industrial and commercial RGB cameras",
+    "camera": "Vehicle-mounted cameras",
     "camera_viewpoint": [
       "wide-view",
       "top-down"
@@ -34,6 +34,14 @@
     "resolution_details": [
       {
         "resolution": "634x414",
+        "count": 1
+      },
+      {
+        "resolution": "720x405",
+        "count": 1
+      },
+      {
+        "resolution": "720x960",
         "count": 1
       },
       {
@@ -54,7 +62,7 @@
       },
       {
         "resolution": "816x612",
-        "count": 3
+        "count": 6
       },
       {
         "resolution": "900x600",
@@ -62,11 +70,11 @@
       },
       {
         "resolution": "960x540",
-        "count": 1
+        "count": 2
       },
       {
         "resolution": "1024x576",
-        "count": 2
+        "count": 3
       },
       {
         "resolution": "1024x768",
@@ -94,7 +102,7 @@
       },
       {
         "resolution": "1280x720",
-        "count": 7215
+        "count": 7690
       },
       {
         "resolution": "1280x960",
@@ -122,7 +130,7 @@
       },
       {
         "resolution": "1632x918",
-        "count": 12
+        "count": 13
       },
       {
         "resolution": "1632x1224",
@@ -142,11 +150,11 @@
       },
       {
         "resolution": "1920x1080",
-        "count": 37027
+        "count": 41404
       },
       {
         "resolution": "1920x1088",
-        "count": 797
+        "count": 810
       },
       {
         "resolution": "1920x1440",
@@ -162,11 +170,11 @@
       },
       {
         "resolution": "2000x1496",
-        "count": 10
+        "count": 11
       },
       {
         "resolution": "2000x1500",
-        "count": 47
+        "count": 51
       },
       {
         "resolution": "2016x1512",
@@ -174,7 +182,7 @@
       },
       {
         "resolution": "2048x1536",
-        "count": 58
+        "count": 61
       },
       {
         "resolution": "2200x1650",
@@ -198,7 +206,7 @@
       },
       {
         "resolution": "4000x2992",
-        "count": 125
+        "count": 131
       },
       {
         "resolution": "4000x3000",
@@ -214,7 +222,7 @@
       },
       {
         "resolution": "4160x3120",
-        "count": 8
+        "count": 9
       },
       {
         "resolution": "4608x3456",
@@ -226,6 +234,8 @@
         "name": "China",
         "resolutions": [
           "634x414",
+          "720x405",
+          "720x960",
           "735x563",
           "744x992",
           "750x1000",
@@ -278,6 +288,14 @@
             "count": 1
           },
           {
+            "resolution": "720x405",
+            "count": 1
+          },
+          {
+            "resolution": "720x960",
+            "count": 1
+          },
+          {
             "resolution": "735x563",
             "count": 1
           },
@@ -295,7 +313,7 @@
           },
           {
             "resolution": "816x612",
-            "count": 3
+            "count": 6
           },
           {
             "resolution": "900x600",
@@ -303,11 +321,11 @@
           },
           {
             "resolution": "960x540",
-            "count": 1
+            "count": 2
           },
           {
             "resolution": "1024x576",
-            "count": 2
+            "count": 3
           },
           {
             "resolution": "1024x768",
@@ -331,7 +349,7 @@
           },
           {
             "resolution": "1280x720",
-            "count": 7215
+            "count": 7690
           },
           {
             "resolution": "1280x960",
@@ -359,7 +377,7 @@
           },
           {
             "resolution": "1632x918",
-            "count": 12
+            "count": 13
           },
           {
             "resolution": "1632x1224",
@@ -379,11 +397,11 @@
           },
           {
             "resolution": "1920x1080",
-            "count": 36755
+            "count": 41132
           },
           {
             "resolution": "1920x1088",
-            "count": 797
+            "count": 810
           },
           {
             "resolution": "1920x1440",
@@ -399,11 +417,11 @@
           },
           {
             "resolution": "2000x1496",
-            "count": 10
+            "count": 11
           },
           {
             "resolution": "2000x1500",
-            "count": 47
+            "count": 51
           },
           {
             "resolution": "2016x1512",
@@ -411,7 +429,7 @@
           },
           {
             "resolution": "2048x1536",
-            "count": 58
+            "count": 61
           },
           {
             "resolution": "2200x1650",
@@ -435,7 +453,7 @@
           },
           {
             "resolution": "4000x2992",
-            "count": 125
+            "count": 131
           },
           {
             "resolution": "4000x3000",
@@ -451,7 +469,7 @@
           },
           {
             "resolution": "4160x3120",
-            "count": 8
+            "count": 9
           },
           {
             "resolution": "4608x3456",
@@ -476,6 +494,16 @@
           }
         ]
       }
+    ],
+    "camera_by_country": [
+      {
+        "name": "China",
+        "camera": "Vehicle-mounted industrial camera"
+      },
+      {
+        "name": "United States",
+        "camera": "Dual GoPro cameras (one oblique wide view, one downward view)"
+      }
     ]
   },
   "annotation_schema": [
@@ -489,7 +517,7 @@
           "description": "Unintentional break in pavement surface (longitudinal/transverse)",
           "color": "#E64A19",
           "canonical_name": "crack",
-          "instances": 72029
+          "instances": 76938
         },
         {
           "id": 2,
@@ -497,7 +525,7 @@
           "description": "Crack that has been repaired with patch material",
           "color": "#FF9800",
           "canonical_name": "repair.general",
-          "instances": 40847
+          "instances": 42292
         },
         {
           "id": 3,
@@ -505,7 +533,7 @@
           "description": "Bowl-shaped depression or hole in pavement surface",
           "color": "#6A1B9A",
           "canonical_name": "pothole",
-          "instances": 14140
+          "instances": 15671
         },
         {
           "id": 4,
@@ -513,7 +541,7 @@
           "description": "Pothole that has been repaired with patch material",
           "color": "#8E24AA",
           "canonical_name": "repair.general",
-          "instances": 8436
+          "instances": 8824
         },
         {
           "id": 5,
@@ -521,7 +549,7 @@
           "description": "Interconnected fatigue crack network (alligatoring)",
           "color": "#3949AB",
           "canonical_name": "crack.alligator",
-          "instances": 7853
+          "instances": 8224
         },
         {
           "id": 6,
@@ -529,7 +557,7 @@
           "description": "Alligator crack region that has been repaired",
           "color": "#5C6BC0",
           "canonical_name": "repair.general",
-          "instances": 2415
+          "instances": 2503
         },
         {
           "id": 7,
@@ -545,7 +573,7 @@
           "description": "Manhole cover or related utility cover feature",
           "color": "#455A64",
           "canonical_name": "context.manhole",
-          "instances": 25965
+          "instances": 28784
         },
         {
           "id": 9,
@@ -553,7 +581,7 @@
           "description": "Loose street debris/waste object on road surface",
           "color": "#00897B",
           "canonical_name": "context.object_fixed",
-          "instances": 3786
+          "instances": 10643
         },
         {
           "id": 10,
@@ -561,7 +589,7 @@
           "description": "Raised traffic-calming road feature",
           "color": "#C0CA33",
           "canonical_name": "context.speed_bump",
-          "instances": 322
+          "instances": 5604
         },
         {
           "id": 11,
@@ -569,7 +597,7 @@
           "description": "Standing water accumulation on pavement",
           "color": "#039BE5",
           "canonical_name": "context.surface_water",
-          "instances": 122
+          "instances": 2755
         }
       ]
     }
@@ -760,63 +788,67 @@
     "unresolved_labels": []
   },
   "statistics": {
-    "n_images": 46124,
-    "n_annotations": 176243,
-    "n_images_with_annotations": 46124,
-    "average_annotations_per_image": 3.821069291475154,
-    "dataset_size": "27.43 GB",
-    "dataset_size_bytes": 29449389002,
-    "dataset_file_count": 92248,
+    "n_images": 51012,
+    "n_annotations": 202566,
+    "n_images_with_annotations": 51012,
+    "average_annotations_per_image": 3.970948012232416,
+    "dataset_size": "30.53 GB",
+    "dataset_size_bytes": 32783024415,
+    "dataset_file_count": 102024,
     "image_format": "yolo",
     "class_distribution": {
-      "street waste": 3786,
-      "patched crack": 40847,
-      "patched pothole": 8436,
-      "alligator crack": 7853,
-      "pothole": 14140,
-      "crack": 72029,
-      "puddle": 122,
-      "manhole": 25965,
-      "speed bump": 322,
-      "patched alligator crack": 2415,
+      "street waste": 10643,
+      "patched crack": 42292,
+      "patched pothole": 8824,
+      "alligator crack": 8224,
+      "pothole": 15671,
+      "crack": 76938,
+      "puddle": 2755,
+      "manhole": 28784,
+      "speed bump": 5604,
+      "patched alligator crack": 2503,
       "clay-patched crack": 328
     },
     "split": {
       "china_train": {
-        "n_images": 31513,
-        "percentage": 0.68,
-        "n_images_with_annotations": 31513,
+        "n_images": 35000,
+        "percentage": 0.69,
+        "n_images_with_annotations": 35000,
         "annotation_coverage": 1.0,
-        "dataset_size": "18.06 GB",
-        "dataset_size_bytes": 19391882535,
-        "dataset_file_count": 63026
+        "dataset_size": "20.28 GB",
+        "dataset_size_bytes": 21773730053,
+        "dataset_file_count": 70000,
+        "annotated": true
       },
       "china_val": {
-        "n_images": 6783,
+        "n_images": 7500,
         "percentage": 0.15,
-        "n_images_with_annotations": 6783,
+        "n_images_with_annotations": 7500,
         "annotation_coverage": 1.0,
-        "dataset_size": "3.90 GB",
-        "dataset_size_bytes": 4190199262,
-        "dataset_file_count": 13566
+        "dataset_size": "4.36 GB",
+        "dataset_size_bytes": 4678256469,
+        "dataset_file_count": 15000,
+        "annotated": true
       },
       "china_test": {
-        "n_images": 6816,
+        "n_images": 7500,
         "percentage": 0.15,
-        "n_images_with_annotations": 6816,
+        "n_images_with_annotations": 7500,
         "annotation_coverage": 1.0,
-        "dataset_size": "3.91 GB",
-        "dataset_size_bytes": 4203070052,
-        "dataset_file_count": 13632
+        "dataset_size": "4.35 GB",
+        "dataset_size_bytes": 4666800740,
+        "dataset_file_count": 15000,
+        "annotated": true
       },
       "us_train": {
         "n_images": 711,
-        "percentage": 0.02,
+        "percentage": 0.01,
         "n_images_with_annotations": 711,
         "annotation_coverage": 1.0,
         "dataset_size": "1.08 GB",
         "dataset_size_bytes": 1163408675,
-        "dataset_file_count": 1422
+        "dataset_file_count": 1422,
+        "annotated": true
       },
       "us_val": {
         "n_images": 148,
@@ -825,7 +857,8 @@
         "annotation_coverage": 1.0,
         "dataset_size": "234.24 MB",
         "dataset_size_bytes": 245620685,
-        "dataset_file_count": 296
+        "dataset_file_count": 296,
+        "annotated": true
       },
       "us_test": {
         "n_images": 153,
@@ -834,16 +867,22 @@
         "annotation_coverage": 1.0,
         "dataset_size": "243.39 MB",
         "dataset_size_bytes": 255207793,
-        "dataset_file_count": 306
+        "dataset_file_count": 306,
+        "annotated": true
       }
+    },
+    "n_images_in_annotated_splits": 51012,
+    "integrity": {
+      "boxes_clipped_to_image": 36,
+      "duplicate_label_lines": 15
     }
   },
   "geographic_coverage": {
     "countries": [
       {
         "name": "China",
-        "image_count": 45112,
-        "annotated_image_count": 45112,
+        "image_count": 50000,
+        "annotated_image_count": 50000,
         "annotation_coverage": 1.0
       },
       {
@@ -853,10 +892,10 @@
         "annotation_coverage": 1.0
       }
     ],
-    "temporal_scope": "Published 2025"
+    "temporal_scope": "Published 2025; images from Shanghai (China) and Menlo Park and Palo Alto, California (USA)"
   },
   "quality_assurance": {
-    "annotation_quality": "Manual annotation with stratified train/val/test split by source authors",
+    "annotation_quality": "Manual bounding-box annotation in YOLO format; stratified 70/15/15 train/val/test split by source authors.",
     "inter_annotator_agreement": "Not reported",
     "review_status": "Published dataset and benchmark study"
   },
@@ -912,7 +951,7 @@
       "role": "Dataset Creator"
     }
   ],
-  "license": "Science Data Bank terms (license not explicitly specified)",
+  "license": "CC0 1.0",
   "links": {
     "github": "https://github.com/large-road-damage-datalake/pavetrack-object-detection",
     "download": "https://www.scidb.cn/en/detail?dataSetId=e9ffbca43e6e4a5ebdd25663d0de9ad1",

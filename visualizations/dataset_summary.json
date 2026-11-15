@@ -1,59 +1,401 @@
 {
-  "total_images": 46124,
-  "total_annotations": 176243,
+  "total_images": 51012,
+  "total_annotations": 202566,
   "total_classes": 11,
+  "annotated_images": 51012,
+  "annotation_coverage": 1.0,
+  "image_resolution_histogram": {
+    "634x414": 1,
+    "720x405": 1,
+    "720x960": 1,
+    "735x563": 1,
+    "744x992": 3,
+    "750x1000": 1,
+    "816x459": 1,
+    "816x612": 6,
+    "900x600": 2,
+    "960x540": 2,
+    "1024x576": 3,
+    "1024x768": 1,
+    "1040x584": 1,
+    "1040x780": 4,
+    "1080x1920": 1,
+    "1152x864": 6,
+    "1280x600": 740,
+    "1280x720": 7690,
+    "1280x960": 2,
+    "1332x750": 1,
+    "1427x851": 1,
+    "1433x794": 1,
+    "1440x1080": 7,
+    "1508x859": 1,
+    "1632x918": 13,
+    "1632x1224": 1,
+    "1706x1279": 2,
+    "1706x1280": 2,
+    "1824x1368": 2,
+    "1920x1080": 41404,
+    "1920x1088": 810,
+    "1920x1440": 1,
+    "1952x1464": 1,
+    "1984x1488": 1,
+    "2000x1496": 11,
+    "2000x1500": 51,
+    "2016x1512": 3,
+    "2048x1536": 61,
+    "2200x1650": 2,
+    "3000x4000": 1,
+    "3120x4160": 1,
+    "3264x2448": 4,
+    "3648x2736": 4,
+    "4000x2992": 131,
+    "4000x3000": 7,
+    "4080x3060": 8,
+    "4096x3072": 2,
+    "4160x3120": 9,
+    "4608x3456": 2
+  },
+  "resolution_details": [
+    {
+      "resolution": "634x414",
+      "count": 1
+    },
+    {
+      "resolution": "720x405",
+      "count": 1
+    },
+    {
+      "resolution": "720x960",
+      "count": 1
+    },
+    {
+      "resolution": "735x563",
+      "count": 1
+    },
+    {
+      "resolution": "744x992",
+      "count": 3
+    },
+    {
+      "resolution": "750x1000",
+      "count": 1
+    },
+    {
+      "resolution": "816x459",
+      "count": 1
+    },
+    {
+      "resolution": "816x612",
+      "count": 6
+    },
+    {
+      "resolution": "900x600",
+      "count": 2
+    },
+    {
+      "resolution": "960x540",
+      "count": 2
+    },
+    {
+      "resolution": "1024x576",
+      "count": 3
+    },
+    {
+      "resolution": "1024x768",
+      "count": 1
+    },
+    {
+      "resolution": "1040x584",
+      "count": 1
+    },
+    {
+      "resolution": "1040x780",
+      "count": 4
+    },
+    {
+      "resolution": "1080x1920",
+      "count": 1
+    },
+    {
+      "resolution": "1152x864",
+      "count": 6
+    },
+    {
+      "resolution": "1280x600",
+      "count": 740
+    },
+    {
+      "resolution": "1280x720",
+      "count": 7690
+    },
+    {
+      "resolution": "1280x960",
+      "count": 2
+    },
+    {
+      "resolution": "1332x750",
+      "count": 1
+    },
+    {
+      "resolution": "1427x851",
+      "count": 1
+    },
+    {
+      "resolution": "1433x794",
+      "count": 1
+    },
+    {
+      "resolution": "1440x1080",
+      "count": 7
+    },
+    {
+      "resolution": "1508x859",
+      "count": 1
+    },
+    {
+      "resolution": "1632x918",
+      "count": 13
+    },
+    {
+      "resolution": "1632x1224",
+      "count": 1
+    },
+    {
+      "resolution": "1706x1279",
+      "count": 2
+    },
+    {
+      "resolution": "1706x1280",
+      "count": 2
+    },
+    {
+      "resolution": "1824x1368",
+      "count": 2
+    },
+    {
+      "resolution": "1920x1080",
+      "count": 41404
+    },
+    {
+      "resolution": "1920x1088",
+      "count": 810
+    },
+    {
+      "resolution": "1920x1440",
+      "count": 1
+    },
+    {
+      "resolution": "1952x1464",
+      "count": 1
+    },
+    {
+      "resolution": "1984x1488",
+      "count": 1
+    },
+    {
+      "resolution": "2000x1496",
+      "count": 11
+    },
+    {
+      "resolution": "2000x1500",
+      "count": 51
+    },
+    {
+      "resolution": "2016x1512",
+      "count": 3
+    },
+    {
+      "resolution": "2048x1536",
+      "count": 61
+    },
+    {
+      "resolution": "2200x1650",
+      "count": 2
+    },
+    {
+      "resolution": "3000x4000",
+      "count": 1
+    },
+    {
+      "resolution": "3120x4160",
+      "count": 1
+    },
+    {
+      "resolution": "3264x2448",
+      "count": 4
+    },
+    {
+      "resolution": "3648x2736",
+      "count": 4
+    },
+    {
+      "resolution": "4000x2992",
+      "count": 131
+    },
+    {
+      "resolution": "4000x3000",
+      "count": 7
+    },
+    {
+      "resolution": "4080x3060",
+      "count": 8
+    },
+    {
+      "resolution": "4096x3072",
+      "count": 2
+    },
+    {
+      "resolution": "4160x3120",
+      "count": 9
+    },
+    {
+      "resolution": "4608x3456",
+      "count": 2
+    }
+  ],
   "splits_breakdown": {
     "china_train": {
-      "images": 31513,
-      "annotations": 118771,
+      "images": 35000,
+      "annotations": 137375,
+      "annotated_images": 35000,
+      "annotation_coverage": 1.0,
       "classes": {
-        "street waste": 2644,
-        "patched crack": 28016,
-        "patched pothole": 5855,
-        "alligator crack": 5424,
-        "pothole": 9763,
-        "crack": 46997,
-        "puddle": 80,
-        "manhole": 18056,
-        "speed bump": 226,
-        "patched alligator crack": 1710
+        "street waste": 7516,
+        "patched crack": 29042,
+        "patched pothole": 6131,
+        "alligator crack": 5681,
+        "pothole": 10747,
+        "crack": 50458,
+        "puddle": 2001,
+        "manhole": 20070,
+        "speed bump": 3951,
+        "patched alligator crack": 1778
+      },
+      "image_resolution_histogram": {
+        "634x414": 1,
+        "720x405": 1,
+        "720x960": 1,
+        "735x563": 1,
+        "744x992": 2,
+        "750x1000": 1,
+        "816x459": 1,
+        "816x612": 6,
+        "900x600": 1,
+        "960x540": 2,
+        "1024x576": 3,
+        "1024x768": 1,
+        "1040x584": 1,
+        "1040x780": 3,
+        "1152x864": 5,
+        "1280x720": 5365,
+        "1280x960": 2,
+        "1332x750": 1,
+        "1427x851": 1,
+        "1433x794": 1,
+        "1440x1080": 5,
+        "1508x859": 1,
+        "1632x918": 8,
+        "1632x1224": 1,
+        "1706x1279": 1,
+        "1706x1280": 1,
+        "1824x1368": 1,
+        "1920x1080": 28808,
+        "1920x1088": 564,
+        "1920x1440": 1,
+        "1952x1464": 1,
+        "1984x1488": 1,
+        "2000x1496": 9,
+        "2000x1500": 35,
+        "2016x1512": 2,
+        "2048x1536": 39,
+        "2200x1650": 2,
+        "3120x4160": 1,
+        "3264x2448": 4,
+        "3648x2736": 3,
+        "4000x2992": 89,
+        "4000x3000": 4,
+        "4080x3060": 8,
+        "4096x3072": 1,
+        "4160x3120": 8,
+        "4608x3456": 2
       }
     },
     "china_val": {
-      "images": 6783,
-      "annotations": 25500,
+      "images": 7500,
+      "annotations": 29631,
+      "annotated_images": 7500,
+      "annotation_coverage": 1.0,
       "classes": {
-        "street waste": 562,
-        "patched crack": 6100,
-        "patched pothole": 1273,
-        "crack": 10029,
-        "manhole": 3927,
-        "pothole": 1972,
-        "alligator crack": 1226,
-        "puddle": 20,
-        "patched alligator crack": 344,
-        "speed bump": 47
+        "street waste": 1600,
+        "patched crack": 6320,
+        "patched pothole": 1331,
+        "puddle": 437,
+        "crack": 10863,
+        "speed bump": 831,
+        "pothole": 2269,
+        "manhole": 4347,
+        "alligator crack": 1285,
+        "patched alligator crack": 348
+      },
+      "image_resolution_histogram": {
+        "744x992": 1,
+        "1080x1920": 1,
+        "1280x720": 1155,
+        "1632x918": 3,
+        "1706x1280": 1,
+        "1920x1080": 6166,
+        "1920x1088": 124,
+        "2000x1500": 6,
+        "2048x1536": 13,
+        "4000x2992": 27,
+        "4000x3000": 2,
+        "4096x3072": 1
       }
     },
     "china_test": {
-      "images": 6816,
-      "annotations": 25985,
+      "images": 7500,
+      "annotations": 29573,
+      "annotated_images": 7500,
+      "annotation_coverage": 1.0,
       "classes": {
-        "patched crack": 6075,
-        "patched pothole": 1271,
-        "street waste": 580,
-        "crack": 10119,
-        "alligator crack": 1203,
-        "manhole": 3956,
-        "speed bump": 49,
-        "pothole": 2349,
-        "patched alligator crack": 361,
-        "puddle": 22
+        "patched crack": 6274,
+        "patched pothole": 1325,
+        "street waste": 1527,
+        "speed bump": 822,
+        "crack": 10733,
+        "alligator crack": 1258,
+        "manhole": 4341,
+        "pothole": 2599,
+        "patched alligator crack": 377,
+        "puddle": 317
+      },
+      "image_resolution_histogram": {
+        "900x600": 1,
+        "1040x780": 1,
+        "1152x864": 1,
+        "1280x720": 1170,
+        "1440x1080": 2,
+        "1632x918": 2,
+        "1706x1279": 1,
+        "1824x1368": 1,
+        "1920x1080": 6158,
+        "1920x1088": 122,
+        "2000x1496": 2,
+        "2000x1500": 10,
+        "2016x1512": 1,
+        "2048x1536": 9,
+        "3000x4000": 1,
+        "3648x2736": 1,
+        "4000x2992": 15,
+        "4000x3000": 1,
+        "4160x3120": 1
       }
     },
     "us_train": {
       "images": 711,
       "annotations": 4222,
+      "annotated_images": 711,
+      "annotation_coverage": 1.0,
       "classes": {
         "patched crack": 462,
         "crack": 3439,
@@ -61,11 +403,17 @@
         "patched pothole": 26,
         "pothole": 42,
         "clay-patched crack": 235
+      },
+      "image_resolution_histogram": {
+        "1280x600": 522,
+        "1920x1080": 189
       }
     },
     "us_val": {
       "images": 148,
       "annotations": 900,
+      "annotated_images": 148,
+      "annotation_coverage": 1.0,
       "classes": {
         "crack": 752,
         "patched crack": 87,
@@ -73,11 +421,17 @@
         "patched pothole": 6,
         "pothole": 6,
         "clay-patched crack": 45
+      },
+      "image_resolution_histogram": {
+        "1280x600": 104,
+        "1920x1080": 44
       }
     },
     "us_test": {
       "images": 153,
       "annotations": 865,
+      "annotated_images": 153,
+      "annotation_coverage": 1.0,
       "classes": {
         "crack": 693,
         "patched crack": 107,
@@ -85,6 +439,10 @@
         "patched pothole": 5,
         "pothole": 8,
         "clay-patched crack": 48
+      },
+      "image_resolution_histogram": {
+        "1280x600": 114,
+        "1920x1080": 39
       }
     }
   }
