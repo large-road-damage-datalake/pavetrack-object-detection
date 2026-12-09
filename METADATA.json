@@ -19,7 +19,7 @@
     "task_classification": {
       "primary_task": "object_detection"
     },
-    "label_taxonomy_version": "road_damage_v2.1"
+    "label_taxonomy_version": "road_damage_v2.2"
   },
   "imaging_setup": {
     "camera": "Vehicle-mounted cameras",
@@ -524,7 +524,7 @@
           "name": "patched crack",
           "description": "Crack that has been repaired with patch material",
           "color": "#FF9800",
-          "canonical_name": "repair.general",
+          "canonical_name": "crack.sealed",
           "instances": 42292
         },
         {
@@ -564,7 +564,7 @@
           "name": "clay-patched crack",
           "description": "Crack repaired using clay-based material",
           "color": "#F57C00",
-          "canonical_name": "repair.general",
+          "canonical_name": "crack.sealed",
           "instances": 328
         },
         {
@@ -599,11 +599,50 @@
           "canonical_name": "context.surface_water",
           "instances": 2755
         }
-      ]
+      ],
+      "label_encoding": {
+        "kind": "yolo_class_index",
+        "values_by_split": [
+          {
+            "splits": [
+              "china_train",
+              "china_val",
+              "china_test"
+            ],
+            "values": {
+              "0": "crack",
+              "1": "patched crack",
+              "2": "pothole",
+              "3": "patched pothole",
+              "4": "alligator crack",
+              "5": "patched alligator crack",
+              "6": "manhole",
+              "7": "street waste",
+              "8": "speed bump",
+              "9": "puddle"
+            }
+          },
+          {
+            "splits": [
+              "us_train",
+              "us_val",
+              "us_test"
+            ],
+            "values": {
+              "0": "crack",
+              "1": "pothole",
+              "2": "patched crack",
+              "3": "patched pothole",
+              "4": "clay-patched crack",
+              "5": "manhole"
+            }
+          }
+        ]
+      }
     }
   ],
   "class_taxonomy": {
-    "version": "road_damage_v2.1",
+    "version": "road_damage_v2.2",
     "classes": [
       {
         "canonical_name": "crack",
@@ -623,38 +662,38 @@
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook",
+        "mapping_type": "exact",
         "mapping_confidence": "high",
         "description": "Linear fracture in the pavement surface. Used when the source does not distinguish crack types."
       },
       {
-        "canonical_name": "repair.general",
-        "display_name": "Repair",
-        "damage_family": "patch_repair",
-        "damage_subtype": "generic",
+        "canonical_name": "crack.sealed",
+        "display_name": "Sealed Crack",
+        "damage_family": "crack_sealing",
+        "damage_subtype": "sealed",
         "role": "repair",
         "semantic_role": "repair",
         "training_role": "context",
         "status": "stable",
         "is_damage_target": false,
         "aliases": [
-          "Repair",
+          "Sealed Crack",
           "patched crack",
-          "patched pothole",
-          "patched alligator crack",
           "clay-patched crack"
         ],
         "source_labels": [
           "patched crack",
-          "patched pothole",
-          "patched alligator crack",
           "clay-patched crack"
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook",
+        "mapping_type": "lossy",
         "mapping_confidence": "high",
-        "description": "Repaired pavement area, such as a patch or repaired crack, when the source does not give the repair type."
+        "description": "Crack that has been filled or sealed as a maintenance treatment. Treated as repair context rather than open damage. Used when the source does not give the crack type.",
+        "mapping_note": "Merges distinct source labels into one class: patched crack, clay-patched crack.",
+        "resolved_attributes": {
+          "treatment_state": "sealed"
+        }
       },
       {
         "canonical_name": "pothole",
@@ -674,9 +713,35 @@
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook",
+        "mapping_type": "exact",
         "mapping_confidence": "high",
         "description": "Bowl-shaped hole where pavement material has broken away."
+      },
+      {
+        "canonical_name": "repair.general",
+        "display_name": "Repair",
+        "damage_family": "patch_repair",
+        "damage_subtype": "generic",
+        "role": "repair",
+        "semantic_role": "repair",
+        "training_role": "context",
+        "status": "stable",
+        "is_damage_target": false,
+        "aliases": [
+          "Repair",
+          "patched pothole",
+          "patched alligator crack"
+        ],
+        "source_labels": [
+          "patched pothole",
+          "patched alligator crack"
+        ],
+        "taxonomy_source": "codebook",
+        "taxonomy_unresolved": false,
+        "mapping_type": "lossy",
+        "mapping_confidence": "high",
+        "description": "Repaired pavement area, such as a patch or repaired crack, when the source does not give the repair type.",
+        "mapping_note": "Merges distinct source labels into one class: patched pothole, patched alligator crack."
       },
       {
         "canonical_name": "crack.alligator",
@@ -696,7 +761,7 @@
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook",
+        "mapping_type": "exact",
         "mapping_confidence": "high",
         "description": "Interconnected cracks forming small polygonal pieces like alligator skin, usually from fatigue under repeated wheel loads."
       },
@@ -708,7 +773,7 @@
         "role": "context",
         "semantic_role": "road_feature",
         "training_role": "context",
-        "status": "dataset_specific",
+        "status": "stable",
         "is_damage_target": false,
         "aliases": [
           "Manhole"
@@ -716,16 +781,15 @@
         "source_labels": [
           "manhole"
         ],
-        "taxonomy_source": "codebook_specialized",
+        "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook",
+        "mapping_type": "exact",
         "mapping_confidence": "high",
         "description": "Manhole or utility access cover set in the road surface."
       },
       {
         "canonical_name": "context.debris",
         "display_name": "Debris",
-        "description": "Litter, waste or loose material lying on the road.",
         "damage_family": "context_non_damage",
         "damage_subtype": "debris",
         "role": "context",
@@ -734,18 +798,17 @@
         "status": "provisional",
         "is_damage_target": false,
         "aliases": [
-          "debris",
-          "litter",
-          "street waste",
-          "Street Waste"
+          "Debris",
+          "street waste"
         ],
         "source_labels": [
           "street waste"
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook",
-        "mapping_confidence": "high"
+        "mapping_type": "normalized",
+        "mapping_confidence": "high",
+        "description": "Litter, waste or loose material lying on the road."
       },
       {
         "canonical_name": "context.speed_bump",
@@ -765,7 +828,7 @@
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook",
+        "mapping_type": "exact",
         "mapping_confidence": "high",
         "description": "Raised traffic-calming hump across the road."
       },
@@ -775,7 +838,7 @@
         "damage_family": "context_non_damage",
         "damage_subtype": "surface_water",
         "role": "context",
-        "semantic_role": "road_feature",
+        "semantic_role": "non_road_context",
         "training_role": "context",
         "status": "stable",
         "is_damage_target": false,
@@ -787,7 +850,7 @@
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook",
+        "mapping_type": "exact",
         "mapping_confidence": "high",
         "description": "Standing water or puddles on the road surface."
       }
