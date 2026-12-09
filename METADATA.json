@@ -580,7 +580,7 @@
           "name": "street waste",
           "description": "Loose street debris/waste object on road surface",
           "color": "#00897B",
-          "canonical_name": "context.object_fixed",
+          "canonical_name": "context.debris",
           "instances": 10643
         },
         {
@@ -624,7 +624,8 @@
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
         "mapping_type": "codebook",
-        "mapping_confidence": "high"
+        "mapping_confidence": "high",
+        "description": "Linear fracture in the pavement surface. Used when the source does not distinguish crack types."
       },
       {
         "canonical_name": "repair.general",
@@ -652,7 +653,8 @@
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
         "mapping_type": "codebook",
-        "mapping_confidence": "high"
+        "mapping_confidence": "high",
+        "description": "Repaired pavement area, such as a patch or repaired crack, when the source does not give the repair type."
       },
       {
         "canonical_name": "pothole",
@@ -673,7 +675,8 @@
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
         "mapping_type": "codebook",
-        "mapping_confidence": "high"
+        "mapping_confidence": "high",
+        "description": "Bowl-shaped hole where pavement material has broken away."
       },
       {
         "canonical_name": "crack.alligator",
@@ -694,7 +697,8 @@
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
         "mapping_type": "codebook",
-        "mapping_confidence": "high"
+        "mapping_confidence": "high",
+        "description": "Interconnected cracks forming small polygonal pieces like alligator skin, usually from fatigue under repeated wheel loads."
       },
       {
         "canonical_name": "context.manhole",
@@ -715,19 +719,24 @@
         "taxonomy_source": "codebook_specialized",
         "taxonomy_unresolved": false,
         "mapping_type": "codebook",
-        "mapping_confidence": "high"
+        "mapping_confidence": "high",
+        "description": "Manhole or utility access cover set in the road surface."
       },
       {
-        "canonical_name": "context.object_fixed",
-        "display_name": "Fixed Object",
+        "canonical_name": "context.debris",
+        "display_name": "Debris",
+        "description": "Litter, waste or loose material lying on the road.",
         "damage_family": "context_non_damage",
-        "damage_subtype": "object_fixed",
+        "damage_subtype": "debris",
         "role": "context",
         "semantic_role": "non_road_context",
         "training_role": "context",
-        "status": "dataset_specific",
+        "status": "provisional",
         "is_damage_target": false,
         "aliases": [
+          "debris",
+          "litter",
+          "street waste",
           "Street Waste"
         ],
         "source_labels": [
@@ -757,7 +766,8 @@
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
         "mapping_type": "codebook",
-        "mapping_confidence": "high"
+        "mapping_confidence": "high",
+        "description": "Raised traffic-calming hump across the road."
       },
       {
         "canonical_name": "context.surface_water",
@@ -778,7 +788,8 @@
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
         "mapping_type": "codebook",
-        "mapping_confidence": "high"
+        "mapping_confidence": "high",
+        "description": "Standing water or puddles on the road surface."
       }
     ],
     "damage_types": [
