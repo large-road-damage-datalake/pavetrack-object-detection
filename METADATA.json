@@ -623,7 +623,7 @@
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook-based",
+        "mapping_type": "codebook",
         "mapping_confidence": "high"
       },
       {
@@ -651,7 +651,7 @@
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook-based",
+        "mapping_type": "codebook",
         "mapping_confidence": "high"
       },
       {
@@ -672,7 +672,7 @@
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook-based",
+        "mapping_type": "codebook",
         "mapping_confidence": "high"
       },
       {
@@ -693,7 +693,7 @@
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook-based",
+        "mapping_type": "codebook",
         "mapping_confidence": "high"
       },
       {
@@ -714,14 +714,14 @@
         ],
         "taxonomy_source": "codebook_specialized",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook-based",
+        "mapping_type": "codebook",
         "mapping_confidence": "high"
       },
       {
         "canonical_name": "context.object_fixed",
-        "display_name": "Street Waste",
+        "display_name": "Fixed Object",
         "damage_family": "context_non_damage",
-        "damage_subtype": "street_waste",
+        "damage_subtype": "object_fixed",
         "role": "context",
         "semantic_role": "non_road_context",
         "training_role": "context",
@@ -735,7 +735,7 @@
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook-based",
+        "mapping_type": "codebook",
         "mapping_confidence": "high"
       },
       {
@@ -756,7 +756,7 @@
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook-based",
+        "mapping_type": "codebook",
         "mapping_confidence": "high"
       },
       {
@@ -777,7 +777,7 @@
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook-based",
+        "mapping_type": "codebook",
         "mapping_confidence": "high"
       }
     ],
