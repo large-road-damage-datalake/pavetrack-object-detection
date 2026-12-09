@@ -4,7 +4,7 @@
     "id": "pavetrack-object-detection",
     "name": "PaveTrack",
     "short_name": "pavetrack-od",
-    "description": "Object detection packaging of PaveTrack, a multi-country pavement distress dataset released through Science Data Bank with YOLO annotations.",
+    "description": "PaveTrack is a multi-country pavement distress dataset with YOLO box annotations, released through Science Data Bank.",
     "year": 2025
   },
   "project_context": {
