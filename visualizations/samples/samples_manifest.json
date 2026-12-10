@@ -2,7 +2,7 @@
   "samples": [
     {
       "file": "sample_01_c3_crack-manhole-pothole.jpg",
-      "source": "D:/PhD/Datasets/object_detection/PaveTrack/China/val/images\\000072-2022-03-05_08-46-36-147.jpg",
+      "source": "000072-2022-03-05_08-46-36-147.jpg",
       "classes": [
         "crack",
         "manhole",
@@ -38,7 +38,7 @@
     },
     {
       "file": "sample_02_c1_manhole.jpg",
-      "source": "D:/PhD/Datasets/object_detection/PaveTrack/China/train/images\\000126-2022-10-11_10-03-28-268.jpg",
+      "source": "000126-2022-10-11_10-03-28-268.jpg",
       "classes": [
         "manhole"
       ],
@@ -72,7 +72,7 @@
     },
     {
       "file": "sample_03_c2_crack-patched_crack.jpg",
-      "source": "D:/PhD/Datasets/object_detection/PaveTrack/China/train/images\\000033-2021-01-13_12-13-04-375.jpg",
+      "source": "000033-2021-01-13_12-13-04-375.jpg",
       "classes": [
         "crack",
         "patched crack"
@@ -107,7 +107,7 @@
     },
     {
       "file": "sample_04_c2_manhole-puddle.jpg",
-      "source": "D:/PhD/Datasets/object_detection/PaveTrack/China/train/images\\000018-2022-05-03_14-45-28-713.jpg",
+      "source": "000018-2022-05-03_14-45-28-713.jpg",
       "classes": [
         "manhole",
         "puddle"
@@ -142,7 +142,7 @@
     },
     {
       "file": "sample_05_c3_crack-manhole-patched_crack.jpg",
-      "source": "D:/PhD/Datasets/object_detection/PaveTrack/China/train/images\\000050-2022-05-13_10-31-39-360.jpg",
+      "source": "000050-2022-05-13_10-31-39-360.jpg",
       "classes": [
         "crack",
         "manhole",
@@ -178,7 +178,7 @@
     },
     {
       "file": "sample_06_c4_crack-manhole-patched_crack.jpg",
-      "source": "D:/PhD/Datasets/object_detection/PaveTrack/China/train/images\\000123-2022-10-31_10-04-00-375.jpg",
+      "source": "000123-2022-10-31_10-04-00-375.jpg",
       "classes": [
         "crack",
         "manhole",
@@ -215,7 +215,7 @@
     },
     {
       "file": "sample_07_c1_speed_bump.jpg",
-      "source": "D:/PhD/Datasets/object_detection/PaveTrack/China/train/images\\000118-2022-06-01_10-44-33-134.jpg",
+      "source": "000118-2022-06-01_10-44-33-134.jpg",
       "classes": [
         "speed bump"
       ],
@@ -249,7 +249,7 @@
     },
     {
       "file": "sample_08_c4_manhole-patched_alligator_crack-patched_crack.jpg",
-      "source": "D:/PhD/Datasets/object_detection/PaveTrack/China/val/images\\000033-2021-11-04_11-50-39-245.jpg",
+      "source": "000033-2021-11-04_11-50-39-245.jpg",
       "classes": [
         "manhole",
         "patched alligator crack",
@@ -286,7 +286,7 @@
     },
     {
       "file": "sample_09_c1_alligator_crack.jpg",
-      "source": "D:/PhD/Datasets/object_detection/PaveTrack/China/test/images\\n00048-2022-11-11_11-15-47-083.jpg",
+      "source": "n00048-2022-11-11_11-15-47-083.jpg",
       "classes": [
         "alligator crack"
       ],
@@ -320,7 +320,7 @@
     },
     {
       "file": "sample_10_c2_clay-patched_crack-crack.png",
-      "source": "D:/PhD/Datasets/object_detection/PaveTrack/US/train/images\\0605_S4.png",
+      "source": "0605_S4.png",
       "classes": [
         "clay-patched crack",
         "crack"

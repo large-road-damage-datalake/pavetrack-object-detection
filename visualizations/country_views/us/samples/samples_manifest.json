@@ -2,7 +2,7 @@
   "samples": [
     {
       "file": "sample_01_c4_crack-manhole-patched_pothole.png",
-      "source": "D:/PhD/Datasets/object_detection/PaveTrack/US/test/images\\0392_S3.png",
+      "source": "0392_S3.png",
       "classes": [
         "crack",
         "manhole",
@@ -35,7 +35,7 @@
     },
     {
       "file": "sample_02_c3_crack-manhole-patched_crack.png",
-      "source": "D:/PhD/Datasets/object_detection/PaveTrack/US/train/images\\0067_S1.png",
+      "source": "0067_S1.png",
       "classes": [
         "crack",
         "manhole",
@@ -67,7 +67,7 @@
     },
     {
       "file": "sample_03_c2_clay-patched_crack-crack.png",
-      "source": "D:/PhD/Datasets/object_detection/PaveTrack/US/val/images\\0955_S4.png",
+      "source": "0955_S4.png",
       "classes": [
         "clay-patched crack",
         "crack"
@@ -98,7 +98,7 @@
     },
     {
       "file": "sample_04_c1_crack.png",
-      "source": "D:/PhD/Datasets/object_detection/PaveTrack/US/train/images\\0220_S2.png",
+      "source": "0220_S2.png",
       "classes": [
         "crack"
       ],
@@ -128,7 +128,7 @@
     },
     {
       "file": "sample_05_c3_crack-manhole-pothole.png",
-      "source": "D:/PhD/Datasets/object_detection/PaveTrack/US/train/images\\0423_S3.png",
+      "source": "0423_S3.png",
       "classes": [
         "crack",
         "manhole",
@@ -160,7 +160,7 @@
     },
     {
       "file": "sample_06_c3_crack-patched_pothole-pothole.png",
-      "source": "D:/PhD/Datasets/object_detection/PaveTrack/US/train/images\\0420_S3.png",
+      "source": "0420_S3.png",
       "classes": [
         "crack",
         "patched pothole",
@@ -192,7 +192,7 @@
     },
     {
       "file": "sample_07_c3_crack-manhole-patched_crack.png",
-      "source": "D:/PhD/Datasets/object_detection/PaveTrack/US/train/images\\0440_S3.png",
+      "source": "0440_S3.png",
       "classes": [
         "crack",
         "manhole",
@@ -224,7 +224,7 @@
     },
     {
       "file": "sample_08_c3_crack-patched_pothole-pothole.png",
-      "source": "D:/PhD/Datasets/object_detection/PaveTrack/US/train/images\\0424_S3.png",
+      "source": "0424_S3.png",
       "classes": [
         "crack",
         "patched pothole",
@@ -256,7 +256,7 @@
     },
     {
       "file": "sample_09_c3_crack-patched_crack-pothole.png",
-      "source": "D:/PhD/Datasets/object_detection/PaveTrack/US/val/images\\0436_S3.png",
+      "source": "0436_S3.png",
       "classes": [
         "crack",
         "patched crack",
@@ -288,7 +288,7 @@
     },
     {
       "file": "sample_10_c3_crack-patched_pothole-pothole.png",
-      "source": "D:/PhD/Datasets/object_detection/PaveTrack/US/train/images\\0573_S3.png",
+      "source": "0573_S3.png",
       "classes": [
         "crack",
         "patched pothole",
